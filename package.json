@@ -1,0 +1,13 @@
+{
+  "name": "railassist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RailAssist: Intelligent Indoor Railway Station Navigation and Passenger Assistance System",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "start": "npm --prefix backend start"
+  }
+}
